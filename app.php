@@ -1,0 +1,1 @@
+<?php return ['app_name'=>'SNK LIFAFA','currency'=>'₹'];

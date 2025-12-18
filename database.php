@@ -1,0 +1,1 @@
+<?php return ['host'=>'localhost','dbname'=>'lifafa_db','user'=>'root','pass'=>''];
